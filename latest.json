@@ -1,9 +1,9 @@
 {
  "v": 1,
- "build": 2612290459,
- "file": "duo-2612290459.pack",
- "size": 14745339,
- "sha256": "d73c5af11abc6a853a98c4fefc3dfe39ab4ebccb97780b1cd97b0a7a73dfc8b4",
+ "build": 2612290527,
+ "file": "duo-2612290527.pack",
+ "size": 13712019,
+ "sha256": "32d966f449c70d6bcf8a139f9ddc6e2888f90aa6af22ff7196d2a996ba919a44",
  "shell": 1,
- "sig": "+WuRQjqzVjgjxBicnW6SQfma9bYhDfz78nsfIO7yTJdRRcQ2UCycIZ4xkm24V/3r6gty28PPUgcWbjGSqjI2DQ=="
+ "sig": "GYwpgSP/bNWtyWryBJB34oWilH7dzb7hFztg2HLXX/Ga44RMUn8wYkjfipU1JD7jVYPq4/rXG1NlhF9uGTWIAw=="
 }
